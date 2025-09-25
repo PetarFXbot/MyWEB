@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Shop</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Welcome to the Mini Shop</h1>
+  </header>
+
+  <main>
+    <div class="product" id="product1">
+      <h2>Cool T-Shirt</h2>
+      <p>Price: $20</p>
+      <button onclick="buyItem('Cool T-Shirt', 20)">Buy</button>
+    </div>
+
+    <div class="product" id="product2">
+      <h2>Stylish Hat</h2>
+      <p>Price: $15</p>
+      <button onclick="buyItem('Stylish Hat', 15)">Buy</button>
+    </div>
+
+    <div class="product" id="product3">
+      <h2>Sneakers</h2>
+      <p>Price: $50</p>
+      <button onclick="buyItem('Sneakers', 50)">Buy</button>
+    </div>
+
+    <div id="cart">
+      <h2>🛒 Cart</h2>
+      <ul id="cart-items"></ul>
+      <p><strong>Total:</strong> $<span id="total">0</span></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
